@@ -73,7 +73,7 @@ export default class App {
   }
 
   addSpotLight() {
-    const obj = { color: '#e000ff' };
+    const obj = { color: '#ff0000' };
     const light = new THREE.SpotLight(obj.color, 1, 1000);
 
     light.position.set(0, 27, 0);
@@ -119,7 +119,7 @@ export default class App {
     this.groupMesh = new THREE.Object3D();
 
     const meshParams = {
-      color: '#ff00ff',
+      color: '#0066ff',
       metalness: .58,
       emissive: '#000000',
       roughness: .18,
